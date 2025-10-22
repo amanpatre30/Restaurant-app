@@ -1,0 +1,27 @@
+/* src/components/Category/index.css */
+.category-tabs {
+  display: flex;
+  padding: 10px 20px;
+  border-bottom: 1px solid #e0e0e0;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.tab-item {
+  /* FIX: Resetting default button styles */
+  background: none;
+  border: none;
+  font-family: inherit; /* Use the same font as the rest of the app */
+  font-size: 16px; /* Adjust as needed */
+
+  /* Original styles */
+  padding: 10px 15px;
+  cursor: pointer;
+  color: grey;
+  border-bottom: 3px solid transparent;
+}
+
+.tab-item.active {
+  color: #ff6347;
+  border-bottom: 3px solid #ff6347;
+}
